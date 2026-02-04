@@ -1,0 +1,37 @@
+Project Title :- Cement Strength Prediction Model
+
+Author :- Momin Sohail Amir
+
+Github_Link :- https://github.com/Sohail-m09
+
+LinkedIn:- www.linkedin.com/in/mominsohail 
+
+Email:- sohailmomin001@gmail.com
+
+Problem Statement:-
+
+1) Develop a machine learning model that integrates raw material data and engineered domain features to accurately predict concrete compressive strength.
+2) Demonstrate how domain-informed feature engineering enhances model performance and provides interpretable insights into the material factors driving strength development.
+3) To demonstrate how domain-informed feature engineering not only improves model performance but also provides actionable, interpretable insights into the key physical and chemical factors driving concrete strength development.
+
+Dataser Description:-
+
+1. cement: Amount of Portland cement in the concrete mix (kg/m³).
+2. slag: Amount of blast furnace slag, a supplementary cementitious material (kg/m³).
+3. ash: Amount of fly ash, another supplementary cementitious material (kg/m³).
+4. water: Amount of water used in the mix (kg/m³).
+5. superplastic: Amount of superplasticizer, a chemical admixture for workability (kg/m³).
+6. coarseagg: Amount of coarse aggregates (e.g., gravel) (kg/m³).
+7. fineagg: Amount of fine aggregates (e.g., sand) (kg/m³)
+8. age: Curing time of the concrete sample (days).
+9. strength: Target variable: Compressive strength of the concrete (MPa).
+10. water_cement_ratio: Engineered feature: Ratio of water to cement.
+11. total_binder: Engineered feature: Sum of cement, slag, and ash.
+12. aggregate_to_cement: Engineered feature: Ratio of total aggregate to cement.
+13. cement_water_interaction: Engineered feature: Product of cement and water.
+14. age_strength_proxy: Engineered feature: Interaction term representing strength gain over time.
+
+Key Observations:- 
+
+Multiple Machine learning models are impoemented for finding the strength of the particular sample of the cement like Linear Regressor, Tree based algorithms, Support Vector Regressor and K Neighbor Regressor.
+Around which it is found that the Random Forest Regressor is the best Performaing model from the applied list of models with a total R2_Score of 91%.
